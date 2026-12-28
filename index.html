@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chess Endgames Map</title>
+    <style>body{color:#191919;margin:.5rem 1.5rem;font-family:system-ui,sans-serif}header{align-items:baseline;gap:1.75rem;margin-bottom:.5rem;display:flex}h1{margin:0;font-size:1.25rem}h2{margin:0 0 .5rem;font-size:.875rem}main{flex-wrap:wrap;gap:1rem 1.75rem;display:flex}.right{width:720px}.pair{justify-content:space-between;display:flex}.pair+.pair{margin-top:.5rem}svg{font-size:11px;display:block}p{margin:.25rem 0 0;font-size:12px}a{color:inherit}button{font:inherit;cursor:pointer;background:#fff;border:1px solid #b8b8b8;border-radius:4px;padding:.125rem .75rem}.frame{fill:#fff;stroke:#d9d9d9;cursor:crosshair}.points,.legend circle,.legend path{stroke:#b8b8b8}.points path{cursor:pointer}.points .selected,.legend .selected{stroke:#191919;stroke-width:2px}.lasso{fill:#191919;fill-opacity:.05;stroke:#191919;stroke-dasharray:4 3}.names{text-anchor:middle;pointer-events:none;paint-order:stroke;stroke:#fff;stroke-width:3px}.axis{font:inherit;letter-spacing:-.02em}.axis .domain{display:none}.axis line{stroke:#e1e1e1}.row{text-anchor:middle}.row-name{text-anchor:end}.brush .selection,.chosen{fill:#191919;fill-opacity:.07;stroke:#6b6b6b}.slope{stroke:#6b6b6b;stroke-width:2px}.neighbors{stroke:#191919;stroke-opacity:.5;pointer-events:none}.interval{stroke:#191919;stroke-width:1.5px;pointer-events:none}.reference{stroke:#6b6b6b;stroke-width:3px;pointer-events:none}.score{fill:#191919;pointer-events:none}.scores{pointer-events:none;font-size:12px;font-weight:600}.rings{fill:none;stroke:#f0922b;stroke-width:2px;pointer-events:none}.light{fill:#f1f1f1}.dark{fill:#cdcdcd}.pieces text{text-anchor:middle;dominant-baseline:central;font:27px Segoe UI Symbol,DejaVu Sans,sans-serif}.pieces .white{fill:#fff;stroke:#191919;stroke-width:2.5px;paint-order:stroke}.pieces .black{fill:#191919}.pieces .danger{stroke:#f0922b;stroke-width:5px;paint-order:stroke}#weights{gap:1rem;margin-top:.25rem;font-size:12px;display:flex}#weights label{align-items:center;gap:.25rem;display:flex}#weights input{accent-color:#6b6b6b;width:70px;margin:0}#tooltip{pointer-events:none;background:#fff;border:1px solid #b8b8b8;padding:.5rem .75rem;font-size:12px;line-height:1.5;display:none;position:fixed}#tooltip hr{border:0;border-top:1px solid #e1e1e1;margin:.25rem 0}</style>
+    <script type="module" crossorigin src="./assets/index-D1dTyAeM.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Chess Endgames Map</h1>
+      <p>
+        Score of the side with more material: win 1, draw 0.5, loss 0. Click a dot, or drag over several on the map or rating chart:
+        the other views keep only these games. Click again to clear. Orange: game on the board.<br><b id="selection"></b>
+      </p>
+    </header>
+    <main>
+      <section>
+        <h2 id="map-title"></h2>
+        <div id="map"></div>
+        <div id="weights">Weights in the MDS distance:</div>
+      </section>
+      <div class="right">
+        <div class="pair">
+          <section>
+            <h2>Score by rating</h2>
+            <div id="rating-chart"></div>
+          </section>
+          <section>
+            <h2>Traded in the first 10 moves?</h2>
+            <div id="trade-chart"></div>
+          </section>
+        </div>
+        <div class="pair">
+          <section>
+            <h2>How much lead is enough?</h2>
+            <div id="lead-chart"></div>
+          </section>
+          <section>
+            <h2 id="board-title"></h2>
+            <div id="board"></div>
+            <div id="game">
+              <p id="game-text"></p>
+              <p><button id="next-game">Next game</button> <a id="game-link" target="_blank" rel="noopener">Open on Lichess</a></p>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+    <div id="tooltip"></div>
+  </body>
+</html>
