@@ -4,50 +4,68 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Chess Endgames Map</title>
-    <style>body{color:#191919;margin:.5rem 1.5rem;font-family:system-ui,sans-serif}header{align-items:baseline;gap:1.75rem;margin-bottom:.5rem;display:flex}h1{margin:0;font-size:1.25rem}h2{margin:0 0 .5rem;font-size:.875rem}main{flex-wrap:wrap;gap:1rem 1.75rem;display:flex}.right{width:720px}.pair{justify-content:space-between;display:flex}.pair+.pair{margin-top:.5rem}svg{font-size:11px;display:block}p{margin:.25rem 0 0;font-size:12px}a{color:inherit}button{font:inherit;cursor:pointer;background:#fff;border:1px solid #b8b8b8;border-radius:4px;padding:.125rem .75rem}.frame{fill:#fff;stroke:#d9d9d9;cursor:crosshair}.points,.legend circle,.legend path{stroke:#b8b8b8}.points path{cursor:pointer}.points .selected,.legend .selected{stroke:#191919;stroke-width:2px}.lasso{fill:#191919;fill-opacity:.05;stroke:#191919;stroke-dasharray:4 3}.names{text-anchor:middle;pointer-events:none;paint-order:stroke;stroke:#fff;stroke-width:3px}.axis{font:inherit;letter-spacing:-.02em}.axis .domain{display:none}.axis line{stroke:#e1e1e1}.row{text-anchor:middle}.row-name{text-anchor:end}.brush .selection,.chosen{fill:#191919;fill-opacity:.07;stroke:#6b6b6b}.slope{stroke:#6b6b6b;stroke-width:2px}.neighbors{stroke:#191919;stroke-opacity:.5;pointer-events:none}.interval{stroke:#191919;stroke-width:1.5px;pointer-events:none}.reference{stroke:#6b6b6b;stroke-width:3px;pointer-events:none}.score{fill:#191919;pointer-events:none}.scores{pointer-events:none;font-size:12px;font-weight:600}.rings{fill:none;stroke:#f0922b;stroke-width:2px;pointer-events:none}.light{fill:#f1f1f1}.dark{fill:#cdcdcd}.pieces text{text-anchor:middle;dominant-baseline:central;font:27px Segoe UI Symbol,DejaVu Sans,sans-serif}.pieces .white{fill:#fff;stroke:#191919;stroke-width:2.5px;paint-order:stroke}.pieces .black{fill:#191919}.pieces .danger{stroke:#f0922b;stroke-width:5px;paint-order:stroke}#weights{gap:1rem;margin-top:.25rem;font-size:12px;display:flex}#weights label{align-items:center;gap:.25rem;display:flex}#weights input{accent-color:#6b6b6b;width:70px;margin:0}#tooltip{pointer-events:none;background:#fff;border:1px solid #b8b8b8;padding:.5rem .75rem;font-size:12px;line-height:1.5;display:none;position:fixed}#tooltip hr{border:0;border-top:1px solid #e1e1e1;margin:.25rem 0}</style>
-    <script type="module" crossorigin src="./assets/index-D1dTyAeM.js"></script>
+    <style>html{font-size:min(.651891vw,1.25vh)}body{color:#191919;margin:0;font:1.3rem/1.8rem system-ui,sans-serif}#page{width:148.6rem;margin:0 auto;padding:.8rem 0}h1{margin:0;font-size:2.2rem;line-height:2.8rem}h2{margin:0;font-size:1.5rem;line-height:2.2rem}p{margin:0 0 .4rem}a{color:inherit}button{font:inherit;cursor:pointer;background:#fff;border:1px solid #999;border-radius:.4rem;padding:.3rem 1rem}svg{font-size:12px;display:block;overflow:visible}text{fill:#191919}main{gap:2.4rem;margin-top:.4rem;display:flex}.rating{width:20rem}.endgames{width:73rem}.trades-and-board{width:50.6rem}.step{color:#fff;text-align:center;background:#191919;border-radius:50%;width:1.9rem;margin-right:.5rem;font-size:1.2rem;line-height:1.9rem;display:inline-block}.hint{color:#555;font-size:1.2rem;font-weight:400}.axis{font:inherit}.axis .domain{display:none}.axis line{stroke:#ddd}.axis text{fill:#555}.bars rect{stroke:#888}.interval{stroke:#191919}.reference{stroke:#191919;stroke-width:3px}.groups{font-weight:700}.bars~g text{stroke:#fff;stroke-width:3px;paint-order:stroke}#rating-chart .groups{font-size:15px}.significant{font-weight:700}.overlay{cursor:pointer}.selection{fill-opacity:0;stroke:#191919;stroke-width:3px;cursor:pointer}p.legend{margin:.6rem 0 0;font-size:1.2rem;line-height:1.6rem}.legend span{margin-right:1.6rem;display:inline-block}.legend svg{vertical-align:-.2rem;height:1.3rem;display:inline}#trade-chart{position:relative}.message{display:none;position:absolute;top:4rem}#trade-chart.empty .message{display:block}#trade-chart.empty svg{visibility:hidden}#sentence{white-space:nowrap;height:2.8rem;margin:0;font-size:1.5rem;line-height:2.8rem}#sentence .outlined{border:.3rem solid #191919;border-radius:.5rem;padding:0 .5rem}#sentence .pieces{font-size:1.8rem;font-weight:400}.frame{fill:#fff;stroke:#ddd;cursor:crosshair}.box{cursor:pointer}.box rect{stroke:#bbb}.box line{stroke:#191919;stroke-width:2px}.clear rect{stroke:#555}.boxes .box:not(.clear,.similar,.outlined,:hover) text{fill:#888}.boxes .box:not(.clear,.similar,.outlined,:hover) line{stroke:#888}.similar rect,.similar-key rect{stroke:#191919;stroke-width:2px;stroke-dasharray:4 2}.outlined rect{stroke:#191919;stroke-width:3px}.similar-key rect{fill:none}.grey-key{stroke:#bbb}.limit{fill:#fff;font-size:10px}.badge{pointer-events:none}.badge circle{fill:#191919;stroke:#fff}.badge text{fill:#fff;text-anchor:middle;font-size:10px;font-weight:700}.lasso{fill:#777;fill-opacity:.15;stroke:#191919;stroke-width:1.5px;stroke-dasharray:5 3;pointer-events:none}#weights{gap:2.4rem;display:flex}#weights label{align-items:center;gap:.6rem;display:flex}#weights input{accent-color:#555;width:9rem;height:1.6rem;margin:0}.board{margin-top:1.2rem}#game{gap:1.6rem;display:flex}#game p{margin-bottom:.8rem}.light{fill:#f0f0f0}.dark{fill:#cdcdcd}.square-names{text-anchor:middle}.pieces text{text-anchor:middle;dominant-baseline:central;font:36px Segoe UI Symbol,DejaVu Sans,sans-serif}.pieces .white{fill:#fff;stroke:#191919;stroke-width:2.5px;paint-order:stroke}.pieces .black{fill:#191919}.pieces .opponents-queen{stroke:#f0922b;stroke-width:5px;paint-order:stroke}#position-text,#result-text{font-size:1.5rem;line-height:2rem}#tooltip{pointer-events:none;background:#fff;border:1px solid #999;max-width:19em;padding:.5em .8em;font-size:max(12px,1.2rem);line-height:1.5;display:none;position:fixed}#tooltip hr{border:0;border-top:1px solid #ddd;margin:.4em 0}</style>
+    <script type="module" crossorigin src="./assets/index-BHzRPAgO.js"></script>
   </head>
   <body>
-    <header>
-      <h1>Chess Endgames Map</h1>
-      <p>
-        Score of the side with more material: win 1, draw 0.5, loss 0. Click a dot, or drag over several on the map or rating chart:
-        the other views keep only these games. Click again to clear. Orange: game on the board.<br><b id="selection"></b>
-      </p>
-    </header>
-    <main>
-      <section>
-        <h2 id="map-title"></h2>
-        <div id="map"></div>
-        <div id="weights">Weights in the MDS distance:</div>
-      </section>
-      <div class="right">
-        <div class="pair">
+    <div id="page">
+      <header>
+        <h1>Ahead, so trade pieces? The queen is the piece most worth trading.</h1>
+        <p>6,422 Lichess games in which one player was ahead in material when the endgame began. 1 in 4 of these players did not win.</p>
+      </header>
+      <main>
+        <section class="rating">
+          <h2><span class="step">1</span>What is your rating?</h2>
+          <p>Score of the player ahead: win 100%, draw 50%, loss 0%. Click a row or drag over several.</p>
+          <div id="rating-chart"></div>
+        </section>
+        <section class="endgames">
+          <h2>
+            <span class="step">2</span>Which endgames go wrong?
+            <span class="hint">Point at a box to read it. Click it or draw around several.</span>
+          </h2>
+          <p>Each box is one endgame type. Similar types tend to be close; directions mean nothing.</p>
+          <p id="sentence"></p>
+          <div id="map"></div>
+          <p>
+            <b>What makes two endgames similar?</b>
+            <span class="hint">To the right: it counts more. At 0 it does not count. Only the places change.</span>
+          </p>
+          <div id="weights"></div>
+        </section>
+        <div class="trades-and-board">
           <section>
-            <h2>Score by rating</h2>
-            <div id="rating-chart"></div>
-          </section>
-          <section>
-            <h2>Traded in the first 10 moves?</h2>
-            <div id="trade-chart"></div>
-          </section>
-        </div>
-        <div class="pair">
-          <section>
-            <h2>How much lead is enough?</h2>
-            <div id="lead-chart"></div>
-          </section>
-          <section>
-            <h2 id="board-title"></h2>
-            <div id="board"></div>
-            <div id="game">
-              <p id="game-text"></p>
-              <p><button id="next-game">Next game</button> <a id="game-link" target="_blank" rel="noopener">Open on Lichess</a></p>
+            <h2><span class="step">3</span>Which pieces should I trade? <span class="hint">Click a row.</span></h2>
+            <p>Score of the player ahead. Traded: each player loses one in the first 10 moves.</p>
+            <div id="trade-chart">
+              <p class="message">
+                <b>Not enough games for this comparison.</b><br>
+                Draw around more boxes or drag over more ratings.
+              </p>
             </div>
           </section>
+          <section class="board">
+            <h2><span class="step">4</span>A game the player ahead did not win</h2>
+            <div id="game">
+              <div id="board"></div>
+              <div>
+                <p id="position-text"></p>
+                <p id="result-text"></p>
+                <p><button id="next-game">Next game</button></p>
+                <p>
+                  <a id="game-link" target="_blank" rel="noopener">See it on Lichess</a><br>
+                  <a id="play-link" target="_blank" rel="noopener">Play it against the computer</a>
+                </p>
+                <p><span id="game-number"></span><br><span id="players"></span></p>
+                <p><span class="step">4</span>on the map: the type of this game</p>
+                <p id="queen-key">Orange: the opponent's queen</p>
+              </div>
+            </div>
+            <p id="no-game">No drawn or lost game to show here.</p>
+          </section>
         </div>
-      </div>
-    </main>
-    <div id="tooltip"></div>
+      </main>
+    </div>
+    <div id="tooltip"></div>
   </body>
 </html>
