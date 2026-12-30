@@ -5,13 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Chess Endgames Map</title>
     <style>html{font-size:min(.651891vw,1.25vh)}body{color:#191919;margin:0;font:1.3rem/1.8rem system-ui,sans-serif}#page{width:148.6rem;margin:0 auto;padding-top:.8rem}h1{margin:0;font-size:2.2rem;line-height:2.8rem}h2{margin:0;font-size:1.5rem;line-height:2.2rem}p{margin:0 0 .4rem}a{color:inherit}button{font:inherit;cursor:pointer;background:#fff;border:1px solid #999;border-radius:.4rem;padding:.3rem 1rem}button:hover{background:#eee}svg{font-size:12px;display:block;overflow:visible}svg,button,::backdrop{-webkit-user-select:none;user-select:none}text{fill:#191919}main{gap:2.4rem;margin-top:.4rem;display:flex}.rating{width:20rem}.endgames{width:73rem}.trades-and-board{width:50.6rem}.step{color:#fff;text-align:center;background:#191919;border-radius:50%;width:1.9rem;margin-right:.5rem;font-size:1.2rem;line-height:1.9rem;display:inline-block}.hint{color:#555;font-size:1.2rem;font-weight:400}.endgames,.board{position:relative}#all-endgames,#next-game{padding:0 .8rem;line-height:2.1rem;position:absolute;top:-.4rem;right:0}.axis{font:inherit}.axis .domain{display:none}.axis line{stroke:#ddd}.axis text{fill:#555}.bars rect{stroke:#888}.interval{stroke:#191919}.reference{stroke:#191919;stroke-width:3px}.groups{font-weight:700}.bars~g text{stroke:#fff;stroke-width:3px;paint-order:stroke}#rating-chart .groups{font-size:15px}.significant{font-weight:700}.overlay{cursor:pointer}.selection{fill-opacity:0;stroke:#191919;stroke-width:3px;cursor:pointer}p.legend{margin:.6rem 0 0;font-size:1.2rem;line-height:1.6rem}.legend span{margin-right:1.6rem;display:inline-block}.legend svg{vertical-align:-.2rem;height:1.3rem;display:inline}#trade-chart{position:relative}.message{display:none;position:absolute;top:4rem}#trade-chart.empty .message{display:block}#trade-chart.empty svg{visibility:hidden}#sentence{white-space:nowrap;height:2.8rem;margin:0;font-size:1.5rem;line-height:2.8rem}#sentence .outlined{border:.3rem solid #191919;border-radius:.5rem;padding:0 .5rem}.pieces-text{font-size:1.8rem;font-weight:400}#how-to-practise{padding:0 .8rem;line-height:2.3rem}.frame{fill:#fff;stroke:#ddd;cursor:crosshair}.box{cursor:pointer}.box rect{stroke:#bbb}.box line{stroke:#191919;stroke-width:2px}.clear rect{stroke:#555}.boxes .box:not(.clear,.similar,.outlined,:hover) text{fill:#888}.boxes .box:not(.clear,.similar,.outlined,:hover) line{stroke:#888}.similar rect,.similar-key rect{stroke:#191919;stroke-width:2px;stroke-dasharray:4 2}.outlined rect{stroke:#191919;stroke-width:3px}.similar-key rect{fill:none}.grey-key{stroke:#bbb}.limit{fill:#fff;font-size:10px}.badge{pointer-events:none}.badge circle{fill:#191919;stroke:#fff}.badge text{fill:#fff;text-anchor:middle;font-size:10px;font-weight:700}.lasso{fill:#777;fill-opacity:.15;stroke:#191919;stroke-width:1.5px;stroke-dasharray:5 3;pointer-events:none}#weights{gap:2.4rem;display:flex}#weights label{align-items:center;gap:.6rem;display:flex}#weights input{accent-color:#555;width:9rem;height:1.6rem;margin:0}.board{margin-top:1.2rem}#game{gap:1.6rem;display:flex}#game p{margin-bottom:.8rem}.light{fill:#f0f0f0}.dark{fill:#cdcdcd}.square-names{text-anchor:middle}.pieces text{text-anchor:middle;dominant-baseline:central;font:36px Segoe UI Symbol,DejaVu Sans,sans-serif}.pieces .white{fill:#fff;stroke:#191919;stroke-width:2.5px;paint-order:stroke}.pieces .black{fill:#191919}.pieces .opponents-queen{stroke:#f0922b;stroke-width:5px;paint-order:stroke}#position-text,#result-text{font-size:1.5rem;line-height:2rem}#practise{width:64.8rem;color:inherit;border:1px solid #999;border-radius:.6rem;padding:0;font-size:1.5rem;line-height:2.2rem;right:30.8rem}#practise form{padding:1.6rem 2.4rem}#practise h2{font-size:1.8rem;line-height:2.8rem}#practise h3{margin:1rem 0 0;font-size:1.5rem}#practise ul,#practise ol{margin:0;padding-left:2.2rem}#practise .hint{margin-top:1.2rem}#practise .close{border:none;padding:.6rem 1.1rem;font-size:2.6rem;line-height:2rem;position:absolute;top:.8rem;right:.8rem}#tooltip{pointer-events:none;background:#fff;border:1px solid #999;max-width:19em;padding:.5em .8em;font-size:max(12px,1.2rem);line-height:1.5;display:none;position:fixed}#tooltip hr{border:0;border-top:1px solid #ddd;margin:.4em 0}</style>
-    <script type="module" crossorigin src="./assets/index-ByUwK5qE.js"></script>
+    <script type="module" crossorigin src="./assets/index-DHvVt6Eg.js"></script>
   </head>
   <body>
     <div id="page">
       <header>
         <h1>Ahead, so trade pieces? The queen is the piece most worth trading.</h1>
-        <p>6,422 Lichess games in which one player was ahead in material when the endgame began. 1 in 4 of these players did not win.</p>
+        <p>6,283 Lichess games in which one player was ahead in material when the endgame began. 23% of these players did not win.</p>
       </header>
       <main>
         <section class="rating">
@@ -60,7 +60,10 @@
                 <p id="queen-key">Orange: the opponent's queen</p>
               </div>
             </div>
-            <p id="no-game">No drawn or lost game to show here.</p>
+            <p id="no-game">
+              No game to show here. The board shows games that the player ahead did not win,
+              although the chess engine Stockfish put this player ahead by +1 or more.
+            </p>
           </section>
         </div>
       </main>
@@ -80,7 +83,7 @@
         </p>
         <ol>
           <li><button id="show-exercises"></button> on the board <span class="step">4</span></li>
-          <li>Click "Play it against the computer". You are the player ahead: try to win. If the position is already lost, click "Next game".</li>
+          <li>Click "Play it against the computer". You are the player ahead: try to win. The chess engine Stockfish also puts you ahead.</li>
           <li>Click "See it on Lichess" to see what went wrong in the real game.</li>
         </ol>
         <p class="hint">
@@ -91,6 +94,6 @@
         <button class="close" aria-label="Close">×</button>
       </form>
     </dialog>
-    <div id="tooltip"></div>
+    <div id="tooltip"></div>
   </body>
 </html>
