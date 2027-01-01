@@ -4,74 +4,77 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Chess Endgames Map</title>
-    <style>html{font-size:min(.651891vw,1.25vh)}body{color:#191919;margin:0;font:1.3rem/1.8rem system-ui,sans-serif}#page{width:148.6rem;margin:0 auto;padding-top:.8rem}h1{margin:0;font-size:2.2rem;line-height:2.8rem}h2{margin:0;font-size:1.5rem;line-height:2.2rem}p{margin:0 0 .4rem}a{color:inherit}button{font:inherit;cursor:pointer;background:#fff;border:1px solid #999;border-radius:.4rem;padding:.3rem 1rem}button:hover{background:#eee}svg{font-size:12px;display:block;overflow:visible}svg,button,::backdrop{-webkit-user-select:none;user-select:none}text{fill:#191919}main{gap:2.4rem;margin-top:.4rem;display:flex}.rating{width:20rem}.endgames{width:73rem}.trades-and-board{width:50.6rem}.step{color:#fff;text-align:center;background:#191919;border-radius:50%;width:1.9rem;margin-right:.5rem;font-size:1.2rem;line-height:1.9rem;display:inline-block}.hint{color:#555;font-size:1.2rem;font-weight:400}.endgames,.board{position:relative}#all-endgames,#next-game{padding:0 .8rem;line-height:2.1rem;position:absolute;top:-.4rem;right:0}.axis{font:inherit}.axis .domain{display:none}.axis line{stroke:#ddd}.axis text{fill:#555}.bars rect{stroke:#888}.interval{stroke:#191919}.reference{stroke:#191919;stroke-width:3px}.groups{font-weight:700}.bars~g text{stroke:#fff;stroke-width:3px;paint-order:stroke}#rating-chart .groups{font-size:15px}.significant{font-weight:700}.overlay{cursor:pointer}.selection{fill-opacity:0;stroke:#191919;stroke-width:3px;cursor:pointer}p.legend{margin:.6rem 0 0;font-size:1.2rem;line-height:1.6rem}.legend span{margin-right:1.6rem;display:inline-block}.legend svg{vertical-align:-.2rem;height:1.3rem;display:inline}#trade-chart{position:relative}.message{display:none;position:absolute;top:4rem}#trade-chart.empty .message{display:block}#trade-chart.empty svg{visibility:hidden}#sentence{white-space:nowrap;height:2.8rem;margin:0;font-size:1.5rem;line-height:2.8rem}#sentence .outlined{border:.3rem solid #191919;border-radius:.5rem;padding:0 .5rem}.pieces-text{font-size:1.8rem;font-weight:400}#how-to-practise{padding:0 .8rem;line-height:2.3rem}.frame{fill:#fff;stroke:#ddd;cursor:crosshair}.box{cursor:pointer}.box rect{stroke:#bbb}.box line{stroke:#191919;stroke-width:2px}.clear rect{stroke:#555}.boxes .box:not(.clear,.similar,.outlined,:hover) text{fill:#888}.boxes .box:not(.clear,.similar,.outlined,:hover) line{stroke:#888}.similar rect,.similar-key rect{stroke:#191919;stroke-width:2px;stroke-dasharray:4 2}.outlined rect{stroke:#191919;stroke-width:3px}.similar-key rect{fill:none}.grey-key{stroke:#bbb}.limit{fill:#fff;font-size:10px}.badge{pointer-events:none}.badge circle{fill:#191919;stroke:#fff}.badge text{fill:#fff;text-anchor:middle;font-size:10px;font-weight:700}.lasso{fill:#777;fill-opacity:.15;stroke:#191919;stroke-width:1.5px;stroke-dasharray:5 3;pointer-events:none}#weights{gap:2.4rem;display:flex}#weights label{align-items:center;gap:.6rem;display:flex}#weights input{accent-color:#555;width:9rem;height:1.6rem;margin:0}.board{margin-top:1.2rem}#game{gap:1.6rem;display:flex}#game p{margin-bottom:.8rem}.light{fill:#f0f0f0}.dark{fill:#cdcdcd}.square-names{text-anchor:middle}.pieces text{text-anchor:middle;dominant-baseline:central;font:36px Segoe UI Symbol,DejaVu Sans,sans-serif}.pieces .white{fill:#fff;stroke:#191919;stroke-width:2.5px;paint-order:stroke}.pieces .black{fill:#191919}.pieces .opponents-queen{stroke:#f0922b;stroke-width:5px;paint-order:stroke}#position-text,#result-text{font-size:1.5rem;line-height:2rem}#practise{width:64.8rem;color:inherit;border:1px solid #999;border-radius:.6rem;padding:0;font-size:1.5rem;line-height:2.2rem;right:30.8rem}#practise form{padding:1.6rem 2.4rem}#practise h2{font-size:1.8rem;line-height:2.8rem}#practise h3{margin:1rem 0 0;font-size:1.5rem}#practise ul,#practise ol{margin:0;padding-left:2.2rem}#practise .hint{margin-top:1.2rem}#practise .close{border:none;padding:.6rem 1.1rem;font-size:2.6rem;line-height:2rem;position:absolute;top:.8rem;right:.8rem}#tooltip{pointer-events:none;background:#fff;border:1px solid #999;max-width:19em;padding:.5em .8em;font-size:max(12px,1.2rem);line-height:1.5;display:none;position:fixed}#tooltip hr{border:0;border-top:1px solid #ddd;margin:.4em 0}</style>
-    <script type="module" crossorigin src="./assets/index-DHvVt6Eg.js"></script>
+    <style>html{font-size:min(.651891vw,1.25vh)}body{color:#132b30;background:#eff4f2;margin:0;font:1.3rem/1.8rem system-ui,sans-serif}h1,h2,h3,p{margin:0}h2{font-size:1.8rem;font-weight:600;line-height:2.6rem}a{color:inherit}svg{font-size:12px;display:block;overflow:visible}svg,button,.button,::backdrop{-webkit-user-select:none;user-select:none}text,path{fill:#132b30}.hint{color:#52676a;font-size:1.2rem;line-height:1.6rem}.step{color:#fff;text-align:center;background:#113b38;border-radius:50%;width:1.8rem;font-size:1.1rem;font-weight:600;line-height:1.8rem;display:inline-block}.title .step,dt.step{width:2.4rem;font-size:1.3rem;line-height:2.4rem}.pieces{vertical-align:-.2em;height:1em;font-size:1.15em;display:inline-block}button,.button{box-sizing:border-box;color:#132b30;text-align:center;cursor:pointer;background:#fff;border:1px solid #c3d1cd;border-radius:.8rem;padding:.6rem 1.2rem;font:600 1.3rem/1.8rem system-ui,sans-serif;text-decoration:none}button:hover,.button:hover{background:#e8f0ed}button:disabled{color:#52676a;cursor:default;background:0 0}.primary{color:#fff;background:#066750;border-color:#066750}.primary:hover{background:#04503e}a[target]:after{content:" ↗︎"}header{color:#fff;background:#113b38;align-items:center;gap:1.2rem;height:5.4rem;padding:0 calc(50% - 75.1rem);display:flex}#logo{text-align:center;background:#b9ecd2;border-radius:.8rem;width:3.8rem;font-size:2.6rem;line-height:3.8rem}header div{flex:1}h1{font-size:1.9rem;font-weight:600;line-height:2.4rem}header p{color:#d3e4df;font-size:1.2rem;line-height:1.7rem}header button{color:#fff;background:0 0;border-color:#6f918c}header button:hover{background:#24504c}main{box-sizing:border-box;grid-template:"rating endgames board""trades endgames board"1fr/40.2rem 70.2rem 37.2rem;gap:1.2rem;width:153.4rem;height:74.6rem;margin:0 auto;padding:1.2rem 1.6rem;display:grid}main section{box-sizing:border-box;background:#fff;border:1px solid #d5e0dc;border-radius:1.4rem;padding:1.2rem 1.4rem}.rating{grid-area:rating}.endgames{grid-area:endgames}.trades{grid-area:trades;position:relative}.board{grid-area:board}.title{align-items:center;gap:1rem;height:2.8rem;margin-bottom:.8rem;display:flex}.title .hint,#all-endgames,#pager{margin-left:auto}.foot{border-top:1px solid #d9e2df;margin-top:.6rem;padding-top:.6rem}.grounds rect{fill:#fff}.grounds .pointed-at{fill:#f0f5f3}.axis{font:inherit}.axis .domain{display:none}.axis line{stroke:#d9e2df;stroke-dasharray:3 3}.axis text,.heads text,.usuals text,.games text{fill:#52676a}.bars rect{stroke:#8b9795}.interval{stroke:#132b30;stroke-width:1.5px}.reference{stroke:#132b30;stroke-width:3px}.kinds line{stroke:#d9e2df}.names text{font-size:13px}.scores text,.usuals text,.games text,.heads text{text-anchor:end}.scores text{font-size:13px}.significant{font-weight:700}.few-games text{fill:#52676a;stroke:#fff;stroke-width:4px;paint-order:stroke}.trades .names text{text-anchor:end}.overlay{cursor:pointer}.selection{fill-opacity:0;stroke:#132b30;stroke-width:2.5px;rx:6px;shape-rendering:auto;cursor:pointer}.legend{margin-top:.4rem;font-size:1.2rem;line-height:1.6rem}.legend svg{vertical-align:-.2rem;height:1.3rem;margin-right:.6rem;display:inline}.message{display:none;position:absolute;top:12rem}.empty .message{display:block}.empty svg{visibility:hidden}.count{background:#eef3f1;border-radius:1.2rem;padding:.2rem 1rem;font-size:1.2rem}#sentence{box-sizing:border-box;white-space:nowrap;background:#e8f6ef;border:1px solid #bfe0d0;border-radius:1rem;grid-template-columns:1fr auto;align-items:center;height:5.6rem;padding:0 1.4rem;display:grid}#sentence b{font-size:1.7rem;font-weight:600;line-height:2.6rem}#sentence span{grid-column:1}#sentence button{grid-area:1/2/3}.outlined{border:.25rem solid #132b30;border-radius:.6rem;padding:.1rem .6rem}#map svg{margin:.4rem auto}.frame{fill:#fff;cursor:crosshair}.box{cursor:pointer}.box rect{stroke:#c4cfcc}.box line{stroke:#132b30;stroke-width:2px}.clear rect{stroke:#5c6f72}.boxes .box:not(.clear,.similar,.outlined,:hover) path{fill:#7f8987}.boxes .box:not(.clear,.similar,.outlined,:hover) line{stroke:#7f8987}.similar rect{stroke:#132b30;stroke-width:2px;stroke-dasharray:4 2}.box.outlined rect{stroke:#132b30;stroke-width:3px}.badge{pointer-events:none}.badge circle{fill:#113b38;stroke:#fff}.badge text{fill:#fff;text-anchor:middle;font-size:10px;font-weight:700}.lasso{fill:#066750;fill-opacity:.1;stroke:#132b30;stroke-width:1.5px;stroke-dasharray:5 3;pointer-events:none}#map-legend{white-space:nowrap;grid-template-columns:auto auto 1fr;gap:.6rem 1rem;font-size:1.2rem;line-height:1.7rem;display:grid}#map-legend>:first-child{grid-column:1/4}.piece-key{margin-right:1rem}.scale{color:#fff;border-radius:.3rem;justify-content:space-between;width:11rem;margin:0 .6rem;padding:0 .6rem;font-size:1.1rem;display:inline-flex}.key{box-sizing:border-box;vertical-align:-.2rem;border:1px solid #c4cfcc;border-radius:.3rem;width:2rem;height:1.3rem;margin-right:.6rem;display:inline-block}.key.grey,.key.dashed{margin-left:2rem}.key.dashed{border:2px dashed #132b30}.key.white,.key.black{border-color:#132b30;width:1.4rem;height:1.4rem}.key.black{background:#132b30}.key.queen{vertical-align:middle;border:.25rem solid #d9641b;width:1.8rem;height:1.8rem;margin:0}#weights{gap:2rem;display:flex}#weights label{flex:1;grid-template-columns:1fr auto;display:grid}#weights output{font-weight:600}#weights input{accent-color:#066750;grid-column:1/3;width:100%;height:1.6rem;margin:0}.light{fill:#f4f4e9}.dark{fill:#8fb5a3}.square-names{text-anchor:middle}.queen-outline rect{fill:none;stroke:#d9641b;stroke-width:3px}.board,#game{flex-direction:column;display:flex}#game{flex:1}#pager button{padding:.2rem 1rem}#game-number{text-align:center;white-space:nowrap;width:8rem;display:inline-block}.player{justify-content:space-between;margin:.8rem 0;display:flex}#game .hint{margin-bottom:.4rem}#to-move{margin-bottom:.2rem;font-size:1.8rem;font-weight:600;line-height:2.6rem}#actions{grid-template-columns:1fr 1fr;gap:.8rem;margin-top:auto;display:grid}#play-link{grid-column:1/3}dialog{box-sizing:border-box;width:66rem;color:inherit;border:none;border-radius:1.4rem;padding:0;font-size:1.5rem;line-height:2.2rem}dialog form{padding:1.8rem 2.6rem 2.2rem}dialog h2{margin-bottom:.6rem;font-size:2rem}dialog h3{margin-top:1rem;font-size:1.5rem}dialog ul,dialog ol{margin:0;padding-left:2.2rem}dialog p{margin-bottom:.4rem}dialog .close{border:none;padding:.4rem 1.1rem;font-size:2.6rem;font-weight:400;line-height:2.6rem;position:absolute;top:1rem;right:1rem}#practise{margin-top:17.6rem;left:43rem;right:40.2rem}#practise .hint{margin:1.2rem 0 0}#guide{width:80rem}#guide dl{grid-template-columns:auto 1fr;align-items:start;gap:1.2rem;margin:1.2rem 0 0;display:grid}#guide dd{margin:0}#credit{margin:1.2rem 0 0}#tooltip{pointer-events:none;background:#fff;border:1px solid #8b9795;border-radius:.5em;max-width:19em;padding:.5em .8em;font-size:max(12px,1.2rem);line-height:1.5;display:none;position:fixed}#tooltip hr{border:0;border-top:1px solid #d9e2df;margin:.4em 0}</style>
+    <script type="module" crossorigin src="./assets/index-DlqJ--Ql.js"></script>
   </head>
   <body>
-    <div id="page">
-      <header>
+    <header>
+      <span id="logo"></span>
+      <div>
         <h1>Ahead, so trade pieces? The queen is the piece most worth trading.</h1>
-        <p>6,283 Lichess games in which one player was ahead in material when the endgame began. 23% of these players did not win.</p>
-      </header>
-      <main>
-        <section class="rating">
-          <h2><span class="step">1</span>What is your rating?</h2>
-          <p>Score of the player ahead: win 100%, draw 50%, loss 0%. Click a row or drag over several.</p>
-          <div id="rating-chart"></div>
-        </section>
-        <section class="endgames">
+        <p><b>Chess Endgames Map</b> · 6,283 Lichess games in which one player was ahead in material when the endgame began. 23% of these players did not win.</p>
+      </div>
+      <button id="open-guide">Reading guide</button>
+      <button id="reset">Reset all</button>
+    </header>
+    <main>
+      <section class="rating">
+        <div class="title"><span class="step">1</span><h2>Your rating</h2><span class="hint">Click a row or drag over several</span></div>
+        <div id="rating-chart"></div>
+        <p class="foot hint">Score of the player ahead: win 100%, draw 50%, loss 0%.<br>Rating: the average of both players.</p>
+        <p class="legend"></p>
+      </section>
+      <section class="endgames">
+        <div class="title">
+          <span class="step">2</span><h2>Endgame map</h2><span id="type-count" class="count"></span>
+          <span id="map-hint" class="hint">Click a box or draw around several</span>
           <button id="all-endgames" hidden>Back to all endgames</button>
-          <h2>
-            <span class="step">2</span>Which endgames go wrong?
-            <span class="hint">Point at a box to read it. Click it or draw around several.</span>
-          </h2>
-          <p>Each box is one endgame type. Similar types tend to be close; directions mean nothing.</p>
-          <p id="sentence"></p>
-          <div id="map"></div>
-          <p>
-            <b>What makes two endgames similar?</b>
-            <span class="hint">To the right: it counts more. At 0 it does not count. Only the places change.</span>
-          </p>
-          <div id="weights"></div>
-        </section>
-        <div class="trades-and-board">
-          <section>
-            <h2><span class="step">3</span>Which pieces should I trade? <span class="hint">Click a row.</span></h2>
-            <p>Score of the player ahead. Traded: each player loses one in the first 10 moves.</p>
-            <div id="trade-chart">
-              <p class="message">
-                <b>Not enough games for this comparison.</b><br>
-                Draw around more boxes or drag over more ratings.
-              </p>
-            </div>
-          </section>
-          <section class="board">
-            <h2><span class="step">4</span>A game the player ahead did not win</h2>
-            <div id="game">
-              <button id="next-game">Next game</button>
-              <div id="board"></div>
-              <div>
-                <p><span id="game-number"></span><br><span id="players"></span></p>
-                <p id="position-text"></p>
-                <p id="result-text"></p>
-                <p><a id="play-link" target="_blank" rel="noopener">Play it against the computer</a></p>
-                <p><a id="game-link" target="_blank" rel="noopener">See it on Lichess</a></p>
-                <p><span class="step">4</span>on the map: the type of this game</p>
-                <p id="queen-key">Orange: the opponent's queen</p>
-              </div>
-            </div>
-            <p id="no-game">
-              No game to show here. The board shows games that the player ahead did not win,
-              although the chess engine Stockfish put this player ahead by +1 or more.
-            </p>
-          </section>
         </div>
-      </main>
-    </div>
-    <!-- Popup. Because of method="dialog", a click on one of its two buttons closes it. Esc closes it too. -->
+        <p id="sentence"></p>
+        <div id="map"></div>
+        <div id="map-legend"></div>
+        <div id="weights" class="foot"><b>What makes two<br>endgames similar?</b></div>
+      </section>
+      <section class="trades">
+        <div class="title"><span class="step">3</span><h2>Piece trades</h2><span class="hint">Click a row to compare</span></div>
+        <div id="trade-chart"></div>
+        <p class="foot hint">Traded: each player loses one in the first 10 moves.</p>
+        <p class="legend"></p>
+        <p class="message">
+          <b>Not enough games for this comparison.</b><br>
+          Draw around more boxes or drag over more ratings.
+        </p>
+      </section>
+      <section class="board">
+        <div class="title">
+          <span class="step">4</span><h2>Practice board</h2>
+          <div id="pager"><button id="previous-game" aria-label="Previous game">‹</button> <span id="game-number"></span> <button id="next-game" aria-label="Next game">›</button></div>
+        </div>
+        <div id="game">
+          <p class="hint">Exercises: games the player ahead did not win</p>
+          <p class="player"><span id="opponent"></span><span>opponent</span></p>
+          <div id="board"></div>
+          <p class="player"><span id="player-ahead"></span><span id="lead"></span></p>
+          <p class="hint"><span class="step">4</span> on the map: the type of this game</p>
+          <p id="queen-key" class="hint"><span class="key queen"></span> opponent's queen</p>
+          <p id="to-move" class="foot"></p>
+          <p id="task"></p>
+          <div id="actions">
+            <a id="play-link" class="button primary" target="_blank" rel="noopener">Play it against the computer</a>
+            <button id="show-result">Show the result</button>
+            <a id="game-link" class="button" target="_blank" rel="noopener">See it on Lichess</a>
+          </div>
+        </div>
+        <p id="no-game" hidden>
+          No game to show here. The board shows games that the player ahead did not win,
+          although the chess engine Stockfish put this player ahead by +1 or more.
+        </p>
+      </section>
+    </main>
+    <!-- Popups. Because of method="dialog", a click on a button closes the popup. Esc closes it too. -->
     <dialog id="practise">
       <form method="dialog">
-        <h2>How to practise <span id="practise-type" class="pieces-text"></span></h2>
+        <h2>How to practise <span id="practise-type"></span></h2>
         <p id="practise-pieces"></p>
         <p id="practise-results"></p>
         <h3>How</h3>
@@ -82,7 +85,7 @@
           So your exercises are <span id="practise-games"></span> that the player ahead did not win:
         </p>
         <ol>
-          <li><button id="show-exercises"></button> on the board <span class="step">4</span></li>
+          <li><button id="show-exercises" class="primary"></button> on the board <span class="step">4</span></li>
           <li>Click "Play it against the computer". You are the player ahead: try to win. The chess engine Stockfish also puts you ahead.</li>
           <li>Click "See it on Lichess" to see what went wrong in the real game.</li>
         </ol>
@@ -92,6 +95,36 @@
           by the chess teacher Dan Heisman. Check it against the position.
         </p>
         <button class="close" aria-label="Close">×</button>
+      </form>
+    </dialog>
+    <dialog id="guide">
+      <form method="dialog">
+        <h2>Reading guide</h2>
+        <p>
+          The four views are linked: each one shows only the games that you select in the other three.
+          What you select has a thick dark outline. Click it again to clear it.
+        </p>
+        <dl>
+          <dt class="step">1</dt>
+          <dd>
+            <b>Your rating.</b> A bar is the score of the player ahead: win 100%, draw 50%, loss 0%.
+            The thick line is the usual score, from games with the same rating and material difference.
+          </dd>
+          <dt class="step">2</dt>
+          <dd>
+            <b>Endgame map.</b> Each box is one endgame type. Similar types tend to be close; directions mean nothing.
+            The sliders set what makes two endgames similar. To the right: it counts more. At 0 it does not count. Only the places change.
+          </dd>
+          <dt class="step">3</dt>
+          <dd><b>Piece trades.</b> The same bars, for games without and with a trade. Traded: each player loses one in the first 10 moves.</dd>
+          <dt class="step">4</dt>
+          <dd>
+            <b>Practice board.</b> Games that the player ahead did not win, although the chess engine Stockfish put this player ahead by +1 or more.
+            The number 4 on the map marks the type of the game on the board.
+          </dd>
+        </dl>
+        <p id="credit" class="hint">Chess pieces: <a href="https://github.com/philatype/kosal" target="_blank" rel="noopener">Kosal</a> by Kosal Sen, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. The small pieces are changed to one color.</p>
+        <button class="close" aria-label="Close" autofocus>×</button>
       </form>
     </dialog>
     <div id="tooltip"></div>
